@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv/
+private/
+out/
+queue.json
+*.pem
+*.key
+*.p12
+*.pfx

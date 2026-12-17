@@ -1,0 +1,17 @@
+study_week,planning_month,focus,planned_activity,evidence_to_collect
+1,January,VLAN baseline and addressing,Draw two VLANs across two switches; run the baseline,Topology; configuration; actual observations
+2,January,VLAN trunk fault,Remove VLAN20 from the allowed list; diagnose and restore,Before/after outputs; completed test matrix
+3,January,Resilient switching,LACP and Rapid PVST+ on supported devices,Port-channel and STP state
+4,January,Switching failure investigation,Select root bridge; fail a link; check neighbors,Measured observations; corrected diagram
+5,February,IPv4 and IPv6 routing,Static and floating routes,Address plan; route tables; packet paths
+6,February,Single-area OSPF,OSPFv2/OSPFv3 where supported; investigate one fault,Neighbor state; route evidence; retest
+7,February,Branch services,DHCP and relay; DNS access,Leases and real name-lookup results
+8,February,NAT and troubleshooting,NAT/PAT; separate service and route failures,Translations; troubleshooting table
+9,March,Access policy,Guest staff and server access rules,Allowed and denied test cases
+10,March,Secure administration,SSH/AAA and switch protections where supported,Sanitized evidence; access observations
+11,March,Packet reading,ARP ICMP DHCP DNS TCP in a suitable lab,Actual captures and annotations
+12,March,Operations casebook,Interface routing DNS faults; syslog/SNMP concepts,Three or four incident reports
+13,April,Automation foundation,Inventory and read-only Ansible checks,Playbook; credential-free sample inventory
+14,April,Automation and AI validation,Handle a failure; evaluate AI diagnosis against real output,Actual execution log; evidence for conclusions
+15,April,Integrated capstone,Small campus/branch; wireless scenario; requirements,Topology; tests; runbook; limitations
+16,April,Demonstration and revision,Walkthrough; redo weak labs; official objective review,Short demo; corrected gaps; revision notes

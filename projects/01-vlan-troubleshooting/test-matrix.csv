@@ -1,0 +1,9 @@
+stage,source,destination,expected,observed,evidence_file,recorded_at
+baseline,PC-A,192.168.10.12,Reachable,Not run,,
+baseline,PC-B,192.168.20.12,Reachable,Not run,,
+baseline,PC-A,192.168.20.11,Not reachable without routing,Not run,,
+fault present,PC-A,192.168.10.12,Reachable,Not run,,
+fault present,PC-B,192.168.20.12,Not reachable across trunk,Not run,,
+after restoration,PC-A,192.168.10.12,Reachable,Not run,,
+after restoration,PC-B,192.168.20.12,Reachable,Not run,,
+after restoration,PC-A,192.168.20.11,Still not reachable without routing,Not run,,

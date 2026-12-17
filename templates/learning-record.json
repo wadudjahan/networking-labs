@@ -1,0 +1,20 @@
+{
+  "id": "my-first-vlan-lab",
+  "title": "",
+  "environment": "",
+  "date": "",
+  "what_done": [],
+  "tests": [
+    {
+      "command": "",
+      "expected": "",
+      "observed": "",
+      "passed": null
+    }
+  ],
+  "lesson": "",
+  "next_step": "",
+  "evidence": [],
+  "verified_by_learner": false,
+  "ready_to_publish": false
+}

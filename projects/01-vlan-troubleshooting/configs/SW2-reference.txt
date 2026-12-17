@@ -1,0 +1,31 @@
+! Reference only: unexecuted training configuration for a fresh lab switch.
+! Confirm interface names on your model before applying.
+enable
+configure terminal
+hostname SW2
+vlan 10
+ name STAFF
+exit
+vlan 20
+ name STUDENTS
+exit
+interface fastEthernet0/1
+ description PC-C_STAFF
+ switchport mode access
+ switchport access vlan 10
+ no shutdown
+exit
+interface fastEthernet0/2
+ description PC-D_STUDENTS
+ switchport mode access
+ switchport access vlan 20
+ no shutdown
+exit
+interface gigabitEthernet0/1
+ description TRUNK_TO_SW1_Gi0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20
+ no shutdown
+exit
+end
+! Inspect actual state and run the verification matrix before saving.
